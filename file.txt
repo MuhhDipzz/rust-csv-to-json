@@ -1,1 +1,4 @@
 https://chatgpt.com/share/6921d598-8264-8003-ab47-cc3fa1b8fc90
+
+
+project parsing data dari csv to json
